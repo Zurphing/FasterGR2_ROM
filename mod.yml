@@ -1,0 +1,13 @@
+title: Faster GR2
+original Author: Zurphing
+description: ROM version of FasterGR2
+assets:
+#sora memt edit
+- name: obj/B_CA050.mdlx
+  method: binarc  
+  source:
+  - name: b_ca
+    method: bdscript
+    type: Bdx
+    source:
+    - name: FASTER_GR2.bdscript
